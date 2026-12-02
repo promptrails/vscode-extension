@@ -120,6 +120,7 @@
     "shell-quote": "^1.11.0",
     "postcss-selector-parser": "^7.1.6",
     "minimatch": "^11.0.8",
-    "glob": "^14.0.2"
+    "glob": "^14.0.2",
+    "cross-spawn": "^7.1.2"
   }
 }
